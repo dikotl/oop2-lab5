@@ -1,0 +1,69 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>HorseRacing</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Textures\Background\background.png" />
+    <None Remove="Assets\Textures\Background\Track.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0000.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0001.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0002.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0003.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0004.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0005.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0006.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0007.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0008.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0009.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0010.png" />
+    <None Remove="Assets\Textures\HorseColorMask\horse_color_mask_0011.png" />
+    <None Remove="Assets\Textures\Horse\horse_0000.png" />
+    <None Remove="Assets\Textures\Horse\horse_0001.png" />
+    <None Remove="Assets\Textures\Horse\horse_0002.png" />
+    <None Remove="Assets\Textures\Horse\horse_0003.png" />
+    <None Remove="Assets\Textures\Horse\horse_0004.png" />
+    <None Remove="Assets\Textures\Horse\horse_0005.png" />
+    <None Remove="Assets\Textures\Horse\horse_0006.png" />
+    <None Remove="Assets\Textures\Horse\horse_0007.png" />
+    <None Remove="Assets\Textures\Horse\horse_0008.png" />
+    <None Remove="Assets\Textures\Horse\horse_0009.png" />
+    <None Remove="Assets\Textures\Horse\horse_0010.png" />
+    <None Remove="Assets\Textures\Horse\horse_0011.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Textures\Background\background.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0000.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0001.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0002.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0003.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0004.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0005.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0006.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0007.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0008.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0009.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0010.png" />
+    <Resource Include="Assets\Textures\HorseColorMask\horse_color_mask_0011.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0000.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0001.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0002.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0003.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0004.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0005.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0006.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0007.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0008.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0009.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0010.png" />
+    <Resource Include="Assets\Textures\Horse\horse_0011.png" />
+  </ItemGroup>
+
+</Project>
